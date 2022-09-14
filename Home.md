@@ -9,8 +9,8 @@ If you installed both gtklock and the module using your package manager your can
 gtklock-powerbar-module has a few config options available in ~/.config/gtklock/config.ini:
 ```ini
 [powerbar]
-show-labels=true
-linked-buttons=true
+show-labels=false
+linked-buttons=false
 reboot-command=systemctl reboot
 poweroff-command=systemctl -i poweroff
 ```
