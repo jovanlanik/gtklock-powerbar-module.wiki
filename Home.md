@@ -1,7 +1,7 @@
 # Summary
 - [Usage](#Usage)
 - [Config](#Config)
-- [Command setup](#Command-setup).
+- [Command setup](#Command-setup)
 # Usage
 Load module by running `$ gtklock -m /path/to/powerbar-module.so` or adding `modules=/path/to/powerbar-module.so` to your gtklock config.
 If you installed both gtklock and the module using your package manager your can use `$ gtklock -m powerbar-module` and it will load from the system directory. gtklock should show power control buttons at the bottom of the screen. Proceed to [setup](#Command-setup).
