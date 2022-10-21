@@ -13,6 +13,9 @@ show-labels=false
 linked-buttons=false
 reboot-command=systemctl reboot
 poweroff-command=systemctl -i poweroff
+suspend-command=systemctl suspend
+userswitch-command=
+logout-command=
 ```
 # Command setup
 If you are using systemd, the default systemctl commands should work out-of-the-box.
