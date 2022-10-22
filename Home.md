@@ -19,5 +19,8 @@ logout-command=
 ```
 # Command setup
 If you are using systemd, the default systemctl commands should work out-of-the-box.
-On distros without it you may need to set `reboot-command` to `sudo reboot` and `poweroff-command` to `sudo poweroff`
-or some other distro-specific command.
+On distros without it you may need to set `reboot-command` to `sudo reboot`, `poweroff-command` to `sudo poweroff` and `suspend-command` to `sudo zzz` or some other distro specific command.
+
+The `userswitch-command` and `logout-command` options are session specific. For example `userswitch-command` should be `gdmflexiserver` when using GDM, `dm-tool switch-to-greeter` with LightDM and `lxdm -c USER_SWITCH` with LXDM.
+
+`logout-command` should be `swaymsg exit` for sway.
